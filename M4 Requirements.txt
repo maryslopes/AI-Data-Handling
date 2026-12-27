@@ -7,6 +7,14 @@ fastapi       0.168.1
 uvicorn       0.58.0
 pydantic      2.14.4
 mlflow        3.19.0
-seaborn: 0.12.2
-matplotlib: 3.10.0
-google-cloud-bigquery: 3.11.4
+seaborn       0.12.2
+matplotlib    3.10.0
+google-cloud-bigquery  3.11.4
+scipy         1.15.3
+joblib        1.4.2
+httpx          0.28.1
+requests      2.32.3
+locust        2.37.2
+psutil        7.0.0
+gcsfs        2025.3.2
+
